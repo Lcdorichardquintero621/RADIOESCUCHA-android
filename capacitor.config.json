@@ -1,0 +1,3 @@
+{"appId":"com.radioescucha.app","appName":"RADIO ESCUCHA","webDir":"www",
+ "server":{"androidScheme":"http","cleartext":true},
+ "android":{"allowMixedContent":true}}
